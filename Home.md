@@ -4,6 +4,8 @@ Working in conjunction with the Headamame Team we at Capra Audio have developed 
 
 ![20231228_144855](https://github.com/CapraAudio/Headamame-Capra-Tuning/assets/122894651/86e27e43-3f29-497d-8c96-b17ad09e52c6)
 
+Select the whichever driver you are using in your Headamame:
+
 ## [40mm BDNC Driver](https://github.com/CapraAudio/Headamame-Capra-Tuning/wiki/40mm-BDNC-Driver-Tuning)
 
 ## [40mm Peerless Driver](https://github.com/CapraAudio/Headamame-Capra-Tuning/wiki/40mm-Peerless-Driver-Tuning)
