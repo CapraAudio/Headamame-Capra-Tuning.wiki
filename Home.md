@@ -6,8 +6,16 @@ Working in conjunction with the Headamame Team we at Capra Audio have developed 
 
 Select the whichever driver you are using in your Headamame:
 
+# Headamame V1 Closed backs:
 ## [40mm BDNC Driver](https://github.com/CapraAudio/Headamame-Capra-Tuning/wiki/40mm-BDNC-Driver-Tuning)
 
 ## [40mm Peerless Driver](https://github.com/CapraAudio/Headamame-Capra-Tuning/wiki/40mm-Peerless-Driver-Tuning)
 
 ## [50mm Peerless Driver](https://github.com/CapraAudio/Headamame-Capra-Tuning/wiki/50mm-Peerless-Driver-Tuning)
+
+# Headamame V2 Open backs:
+## [40mm BDNC Driver]()
+
+## [40mm Peerless Driver]()
+
+## [50mm Peerless Driver]()
