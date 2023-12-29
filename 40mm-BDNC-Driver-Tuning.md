@@ -1,4 +1,4 @@
-# The following instructions and Bill of Materials are for tuning the 40mm BDNC driver that Headamame Offers.
+### Note: The following instructions and Bill of Materials are for tuning the 40mm BDNC driver that Headamame Offers.
 
 Luckily it doesn't take much to make the Headamame go from its stock tuning to a more target friendly offering.
 
